@@ -12,3 +12,12 @@ I hope to improve my understanding of Git, GitHub workflows, and collaborative s
 
 ## Fun Fact
 I enjoy debugging problems more than writing code!
+
+## Skills
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+## Goals
+I want to become a full-stack developer and work on real-world projects.
